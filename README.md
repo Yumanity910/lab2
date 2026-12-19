@@ -74,7 +74,7 @@ chmod 755 /home/admin
 ls -la /home/admin
 ```
 <img width="600" height="200" alt="скрин3" src="https://github.com/user-attachments/assets/c8323c1b-d975-4cb2-8af1-7e4159aff42f" />
-<img width="600" height="200" alt="проверка 3 скрин" src="https://github.com/user-attachments/assets/7f7404bb-b76b-41e7-a098-4984c770d3bf" />
+<img width="600" height="50" alt="проверка 3 скрин" src="https://github.com/user-attachments/assets/7f7404bb-b76b-41e7-a098-4984c770d3bf" />
 
 ## 3. Изучение команд управления пользователями
 
@@ -222,7 +222,7 @@ id user5
 ```bash
 getent group developers testers
 ```
-<img width="600" height="300" alt="результат скрипта" src="https://github.com/user-attachments/assets/5048029f-49f6-44c6-b564-0c186fc1d220" />
+<img width="600" height="250" alt="результат скрипта" src="https://github.com/user-attachments/assets/5048029f-49f6-44c6-b564-0c186fc1d220" />
 
 ### Принцип работы скрипта
 
