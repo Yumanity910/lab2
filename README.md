@@ -36,8 +36,7 @@ id user1
 id user2
 getent group developers testers
 ```
-<img width="372" height="199" alt="скрин 1" src="https://github.com/user-attachments/assets/d084061c-804a-42ea-b602-84f6462806c2" />
-
+<img width="600" height="199" alt="скрин 1" src="https://github.com/user-attachments/assets/d084061c-804a-42ea-b602-84f6462806c2" />
 
 ## 2. Настройка прав доступа
 
@@ -61,7 +60,7 @@ chmod 700 /home/admin/data
 chmod 770 /home/admin/logs
 chmod 755 /home/admin
 ```
-<img width="371" height="92" alt="скрин 2" src="https://github.com/user-attachments/assets/30f51218-71da-4b7d-adc9-3debffbf1c35" />
+<img width="600" height="92" alt="скрин 2" src="https://github.com/user-attachments/assets/30f51218-71da-4b7d-adc9-3debffbf1c35" />
 
 ### Установленные права
 
@@ -74,8 +73,8 @@ chmod 755 /home/admin
 ```bash
 ls -la /home/admin
 ```
-<img width="373" height="56" alt="скрин3" src="https://github.com/user-attachments/assets/c8323c1b-d975-4cb2-8af1-7e4159aff42f" />
-<img width="390" height="30" alt="проверка 3 скрин" src="https://github.com/user-attachments/assets/7f7404bb-b76b-41e7-a098-4984c770d3bf" />
+<img width="600" height="56" alt="скрин3" src="https://github.com/user-attachments/assets/c8323c1b-d975-4cb2-8af1-7e4159aff42f" />
+<img width="600" height="30" alt="проверка 3 скрин" src="https://github.com/user-attachments/assets/7f7404bb-b76b-41e7-a098-4984c770d3bf" />
 
 ## 3. Изучение команд управления пользователями
 
@@ -115,7 +114,7 @@ passwd -S user2
 
 Статус `L` означает, что пользователь заблокирован. Так-же после пользователя разблорировал.
 
-<img width="374" height="103" alt="скрин 4" src="https://github.com/user-attachments/assets/08d78b6c-b2d2-4818-a996-bd6f871411f2" />
+<img width="600" height="103" alt="скрин 4" src="https://github.com/user-attachments/assets/08d78b6c-b2d2-4818-a996-bd6f871411f2" />
 
 ## 4. Мониторинг активности пользователей
 
@@ -144,7 +143,7 @@ w
 ```bash
 last
 ```
-<img width="604" height="181" alt="скрин 5" src="https://github.com/user-attachments/assets/175b399e-d484-473d-b7d4-3ab6f17b94f9" />
+<img width="600" height="181" alt="скрин 5" src="https://github.com/user-attachments/assets/175b399e-d484-473d-b7d4-3ab6f17b94f9" />
 
 ## 5. Автоматизация управления пользователями
 
@@ -223,7 +222,7 @@ id user5
 ```bash
 getent group developers testers
 ```
-<img width="614" height="125" alt="результат скрипта" src="https://github.com/user-attachments/assets/5048029f-49f6-44c6-b564-0c186fc1d220" />
+<img width="600" height="125" alt="результат скрипта" src="https://github.com/user-attachments/assets/5048029f-49f6-44c6-b564-0c186fc1d220" />
 
 ### Принцип работы скрипта
 
