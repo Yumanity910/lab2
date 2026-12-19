@@ -37,6 +37,7 @@ id user2
 getent group developers testers
 ```
 <img width="600" height="400" alt="скрин 1" src="https://github.com/user-attachments/assets/d084061c-804a-42ea-b602-84f6462806c2" />
+<img width="600" height="200" alt="скрин 2" src="https://github.com/user-attachments/assets/30f51218-71da-4b7d-adc9-3debffbf1c35" />
 
 ## 2. Настройка прав доступа
 
@@ -60,7 +61,7 @@ chmod 700 /home/admin/data
 chmod 770 /home/admin/logs
 chmod 755 /home/admin
 ```
-<img width="600" height="200" alt="скрин 2" src="https://github.com/user-attachments/assets/30f51218-71da-4b7d-adc9-3debffbf1c35" />
+<img width="600" height="200" alt="скрин3" src="https://github.com/user-attachments/assets/c8323c1b-d975-4cb2-8af1-7e4159aff42f" />
 
 ### Установленные права
 
