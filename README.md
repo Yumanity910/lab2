@@ -28,13 +28,11 @@ usermod -aG developers user1
 usermod -aG testers user2
 ```
 
-Для проверки пользователей и групп использовались команды:
+Для проверки групп использовалась команда:
 
 ```bash
-id admin
-id user1
-id user2
-getent group developers testers
+getent group developers
+getent group testers
 ```
 <img width="600" height="400" alt="скрин 1" src="https://github.com/user-attachments/assets/d084061c-804a-42ea-b602-84f6462806c2" />
 <img width="600" height="200" alt="скрин 2" src="https://github.com/user-attachments/assets/30f51218-71da-4b7d-adc9-3debffbf1c35" />
@@ -207,14 +205,6 @@ chmod +x create_users.sh
 
 ```bash
 ./create_users.sh
-```
-
-### Проверка пользователей
-
-```bash
-id user3
-id user4
-id user5
 ```
 
 ### Проверка групп
